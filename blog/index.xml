@@ -6,6 +6,8 @@
 	<ttl>60</ttl>
 	<generator>Hugo -- gohugo.io</generator>
 	<language>en-us</language>
+	<managingEditor>mat383@example.com (Mat383)</managingEditor>
+	<webMaster>mat383@example.com (Mat383)</webMaster>
 	<lastBuildDate>Tue, 18 Nov 2025 07:24:15 +0000</lastBuildDate>
     
         <atom:link href="https://mat383.com/blog/index.xml" rel="self" type="application/rss+xml" />
@@ -15,7 +17,7 @@
 		<title>My first game jam was in-person!</title>
 		<link>https://mat383.com/blog/my-first-gamejam/</link>
 		<pubDate>Tue, 18 Nov 2025 07:24:15 +0000</pubDate>
-		
+		<author>mat383@example.com (Mat383)</author>
 		<guid>https://mat383.com/blog/my-first-gamejam/</guid>
 		
 		
@@ -51,7 +53,7 @@
 		<title>Drive Ahead Prototype</title>
 		<link>https://mat383.com/blog/drive-ahead-prototype/</link>
 		<pubDate>Sat, 16 Aug 2025 15:53:35 +1000</pubDate>
-		
+		<author>mat383@example.com (Mat383)</author>
 		<guid>https://mat383.com/blog/drive-ahead-prototype/</guid>
 		
 		
@@ -68,7 +70,7 @@
 		<title>Serene Islands 3D Environment</title>
 		<link>https://mat383.com/blog/serene-islands-3d-environment/</link>
 		<pubDate>Sun, 01 Jun 2025 15:53:35 +1000</pubDate>
-		
+		<author>mat383@example.com (Mat383)</author>
 		<guid>https://mat383.com/blog/serene-islands-3d-environment/</guid>
 		
 		
@@ -100,7 +102,7 @@
 		<title>Hypnotic Typing Prototype</title>
 		<link>https://mat383.com/blog/hypnotic-typing-prototype/</link>
 		<pubDate>Thu, 15 May 2025 15:53:35 +1000</pubDate>
-		
+		<author>mat383@example.com (Mat383)</author>
 		<guid>https://mat383.com/blog/hypnotic-typing-prototype/</guid>
 		
 		
@@ -126,7 +128,7 @@
 		<title>Fast Ball Prototype</title>
 		<link>https://mat383.com/blog/fast-ball-prototype/</link>
 		<pubDate>Thu, 10 Apr 2025 15:53:35 +1000</pubDate>
-		
+		<author>mat383@example.com (Mat383)</author>
 		<guid>https://mat383.com/blog/fast-ball-prototype/</guid>
 		
 		
@@ -146,7 +148,7 @@
 		<title>Microphone Game Prototype</title>
 		<link>https://mat383.com/blog/microphone-game-prototype/</link>
 		<pubDate>Tue, 25 Mar 2025 15:53:35 +1000</pubDate>
-		
+		<author>mat383@example.com (Mat383)</author>
 		<guid>https://mat383.com/blog/microphone-game-prototype/</guid>
 		
 		
@@ -165,7 +167,7 @@
 		<title>Learning Godot in 30 Days (gone wrong)</title>
 		<link>https://mat383.com/blog/learning-godot-in-30-days/</link>
 		<pubDate>Sat, 01 Feb 2025 12:36:12 +0000</pubDate>
-		
+		<author>mat383@example.com (Mat383)</author>
 		<guid>https://mat383.com/blog/learning-godot-in-30-days/</guid>
 		
 		
@@ -237,7 +239,7 @@
 		<title>Holiday Pictures from Cairns</title>
 		<link>https://mat383.com/blog/cairns-holiday-pics/</link>
 		<pubDate>Wed, 21 Aug 2024 05:54:00 +1000</pubDate>
-		
+		<author>mat383@example.com (Mat383)</author>
 		<guid>https://mat383.com/blog/cairns-holiday-pics/</guid>
 		
 		
@@ -331,7 +333,7 @@
 		<title>Building this website</title>
 		<link>https://mat383.com/blog/building-this-website/</link>
 		<pubDate>Sat, 03 Aug 2024 04:23:38 +1000</pubDate>
-		
+		<author>mat383@example.com (Mat383)</author>
 		<guid>https://mat383.com/blog/building-this-website/</guid>
 		
 		
